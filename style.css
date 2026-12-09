@@ -20,10 +20,15 @@ h1 {
   margin: 0 0 12px;
 }
 
-.lead {
+.lead p {
   font-size: 1.25rem;
   color: #5b6478;
   margin: 0;
+}
+
+.lead2:hover {
+  color: red;
+  font-size: 200%;
 }
 
 section { margin-top: 48px; }
